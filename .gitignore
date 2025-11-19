@@ -1,0 +1,11 @@
+#MAC OS
+.DS_Store
+
+#Windows-OS
+thumbs.db
+
+#JARFiles
+*.jar
+
+[xyz]*.txt
+
